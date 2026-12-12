@@ -1,0 +1,1 @@
+var e=new URL(`strokes-ffc785f63c1008d7.json`,document.baseURI).href;export{e as default};
